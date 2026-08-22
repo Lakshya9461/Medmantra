@@ -1,0 +1,1 @@
+"""MedMantra backend application package."""

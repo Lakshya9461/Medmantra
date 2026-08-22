@@ -1,0 +1,66 @@
+name: medmantra
+description: "MedMantra — Pharmacy Management App"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── State management ──────────────────────────────────────────────────
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # ── Networking ────────────────────────────────────────────────────────
+  dio: ^5.6.0
+
+  # ── Data Models ───────────────────────────────────────────────────────
+  freezed_annotation: ^3.0.0
+  json_annotation: ^4.9.0
+
+  # ── Routing & Security ────────────────────────────────────────────────
+  go_router: ^14.0.0
+  flutter_secure_storage: ^9.2.2
+  local_auth: ^2.2.0
+  jwt_decoder: ^2.0.1
+  
+  # ── Camera & Images ───────────────────────────────────────────────────
+  mobile_scanner: ^5.0.0
+  image_picker: ^1.1.2
+  cached_network_image: ^3.3.1
+
+  # ── Local database (Drift) ────────────────────────────────────────────
+  drift: ^2.19.1
+  sqlite3_flutter_libs: ^0.5.24
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+  # ── UI / Theming ──────────────────────────────────────────────────────
+  google_fonts: ^6.2.1
+  printing: ^5.15.0
+  pdf: ^3.13.0
+  blue_thermal_printer: ^1.2.3
+  uuid: ^4.5.3
+  file_picker: ^11.0.2
+  csv: ^8.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+  # ── Code generation ───────────────────────────────────────────────────
+  build_runner: ^2.4.11
+  drift_dev: ^2.19.1
+  riverpod_generator: ^2.4.3
+  custom_lint: ^0.7.6
+  riverpod_lint: ^2.6.4
+  freezed: ^3.0.0
+  json_serializable: ^6.9.0
+
+flutter:
+  uses-material-design: true
